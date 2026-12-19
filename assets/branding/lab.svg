@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" font-family="monospace">
+<rect x="0" y="0" width="960" height="164" rx="15" fill="#0d1117"/><rect x="0" y="25" width="5" height="48" rx="2" fill="#7AA2F7"/><path d="M30 29H76V46H30Z M30 54H76V71H30Z M37 37H43 M37 62H43" fill="none" stroke="#7AA2F7" stroke-width="4" stroke-linejoin="round"/><text x="98" y="63" font-size="40" font-weight="700" fill="#eff4ff">Homelab</text>
+<text x="715" y="60" font-size="24" font-weight="400" fill="#7AA2F7">INFRASTRUCTURE</text>
+<rect x="29" y="93" width="268" height="51" rx="9" fill="#192337"/><text x="83" y="127" font-size="26" font-weight="400" fill="#7AA2F7">Arch Linux</text>
+<text x="308" y="129" font-size="30" font-weight="400" fill="#7AA2F7">→</text>
+<rect x="344" y="93" width="268" height="51" rx="9" fill="#192337"/><text x="430" y="127" font-size="26" font-weight="400" fill="#7AA2F7">Docker</text>
+<text x="623" y="129" font-size="30" font-weight="400" fill="#7AA2F7">→</text>
+<rect x="659" y="93" width="268" height="51" rx="9" fill="#192337"/><text x="729" y="127" font-size="26" font-weight="400" fill="#7AA2F7">Services</text>
+</svg>

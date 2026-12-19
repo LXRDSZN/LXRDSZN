@@ -43,6 +43,23 @@ def card(height, rows, shapes=""):
     return svg + shapes + '</svg>\n'
 
 
+def overview(today, repos, stars, contributions, streak, langs):
+    rows = [(35, "7AA2F7", f"GitHub  /  {today}")]
+    shapes = '<path d="M20 154H580" stroke="#30363D"/>'
+    for i, (value, title) in enumerate([(repos, "Repos"), (stars, "Stars"),
+                                        (contributions, "Year total"), (streak, "Day streak")]):
+        x = 75 + 146 * i
+        shapes += f'<g text-anchor="middle" font-family="monospace"><text x="{x}" y="96" font-size="39" fill="#00F7F4">{value}</text><text x="{x}" y="129" font-size="19" fill="#C9D1D9">{title}</text></g>\n'
+    rows.append((191, "7AA2F7", "Top languages by repository"))
+    for i, (lang, count) in enumerate(langs.most_common(5)):
+        y = 232 + i * 35
+        rows.append((y, "C9D1D9", lang[:14]))
+        color = ["00F7F4", "7AA2F7", "BB9AF7", "F7B58B", "9ECE6A"][i]
+        width = round(315 * count / max(langs.values()))
+        shapes += f'<rect x="215" y="{y-14}" width="315" height="12" rx="6" fill="#263145"/><rect x="215" y="{y-14}" width="{width}" height="12" rx="6" fill="#{color}"/><text x="579" y="{y}" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">{count}</text>\n'
+    return card(rows[-1][0] + 26, rows, shapes)
+
+
 def generate():
     repos = []
     for page in range(1, 101):
@@ -68,14 +85,7 @@ def generate():
         if not n:
             break
         streak += 1
-    rows = [(34, "00F7F4", f"Public profile  /  {today}"),
-            (73, "C9D1D9", f"{len(repos)} repositories   {stars} stars"),
-            (106, "C9D1D9", f"{sum(values)} contributions in 365 days"),
-            (139, "C9D1D9", f"Streak through today: {streak} days"),
-            (185, "7AA2F7", "Top languages by repository")]
-    for i, (lang, count) in enumerate(langs.most_common(5)):
-        rows.append((220+i*31, "C9D1D9", f"{lang}  /  {count}"))
-    data = {"overview": card(rows[-1][0]+22, rows)}
+    data = {"overview": overview(today, len(repos), stars, sum(values), streak, langs)}
     recent = values[-56:]
     bars = ""
     for i, value in enumerate(recent):
