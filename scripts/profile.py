@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timedelta
 from html import escape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -37,7 +38,7 @@ def validate(name, svg):
 
 def card(height, rows, shapes=""):
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="{height}" viewBox="0 0 600 {height}">\n'
-    svg += '<rect width="100%" height="100%" rx="12" fill="#0D1117"/>\n'
+    svg += '<rect width="100%" height="100%" rx="12" fill="#1A1B26" stroke="#30363D" stroke-width="2"/>\n'
     for y, color, line in rows:
         svg += f'<text x="20" y="{y}" fill="#{color}" font-family="monospace" font-size="22">{escape(line)}</text>\n'
     return svg + shapes + '</svg>\n'
@@ -54,10 +55,27 @@ def overview(today, repos, stars, contributions, streak, langs):
     for i, (lang, count) in enumerate(langs.most_common(5)):
         y = 232 + i * 35
         rows.append((y, "C9D1D9", lang[:14]))
-        color = ["00F7F4", "7AA2F7", "BB9AF7", "F7B58B", "9ECE6A"][i]
+        color = ["00F7F4", "7AA2F7", "BB9AF7", "A9B1D6", "9ECE6A"][i]
         width = round(315 * count / max(langs.values()))
-        shapes += f'<rect x="215" y="{y-14}" width="315" height="12" rx="6" fill="#263145"/><rect x="215" y="{y-14}" width="{width}" height="12" rx="6" fill="#{color}"/><text x="579" y="{y}" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">{count}</text>\n'
+        shapes += f'<rect x="215" y="{y-14}" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="{y-14}" width="{width}" height="12" rx="6" fill="#{color}"/><text x="579" y="{y}" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">{count}</text>\n'
     return card(rows[-1][0] + 26, rows, shapes)
+
+
+def theme_summary(svg):
+    for old, new in (("#1a1b27", "#1A1B26"), ("#70a5fd", "#7AA2F7"),
+                     ("#38bdae", "#00F7F4"), ("#bf91f3", "#BB9AF7")):
+        svg = svg.replace(old, new)
+    return svg
+
+
+def theme_snake(svg):
+    colors = {"cs": "BB9AF7", "ce": "212B3D", "c0": "212B3D", "c1": "155468",
+              "c2": "117F96", "c3": "0CCACD", "c4": "00F7F4"}
+    for key, value in colors.items():
+        svg = re.sub(rf"--{key}:[^;}}]+", f"--{key}:#{value}", svg)
+    if "background-color:" not in svg:
+        svg = svg.replace("<style>", "<style>svg{background-color:#1A1B26}", 1)
+    return svg.replace("background-color:#0D1117", "background-color:#1A1B26")
 
 
 def generate():
@@ -95,10 +113,31 @@ def generate():
     data["activity"] = card(177, [(34, "7AA2F7", f"Last 8 weeks  /  {sum(recent)} contributions")], bars)
     for name in ("most-commit-language", "productive-time"):
         data[name] = get(f"https://github-profile-summary-cards.vercel.app/api/cards/{name}?username={USER}&theme=tokyonight&utcOffset=-6", "image/svg+xml")
+        data[name] = theme_summary(data[name])
     for name, svg in data.items():
         validate(name, svg)
     for name, svg in data.items():
         (STATS / f"{name}.svg").write_text(svg.strip()+"\n")
+
+
+class ProfileHTML(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.images = []
+        self.links = []
+        self.anchors = set()
+
+    def handle_starttag(self, tag, attrs):
+        attr = dict(attrs)
+        if tag == "img":
+            if not attr.get("alt"):
+                raise ValueError("Missing image description")
+            self.images.append(attr["src"])
+        if tag == "a":
+            if "href" in attr:
+                self.links.append(attr["href"])
+            if "name" in attr:
+                self.anchors.add(attr["name"])
 
 
 if __name__ == "__main__":
@@ -108,13 +147,23 @@ if __name__ == "__main__":
         path = STATS / "snake.svg"
         svg = path.read_text()
         validate("snake", svg)
-        if "background-color:#0D1117" not in svg:
-            svg = svg.replace("<style>", "<style>svg{background-color:#0D1117}", 1)
-            path.write_text(svg)
+        path.write_text(theme_snake(svg))
     readme = Path("README.md").read_text()
-    for src in re.findall(r'!\[[^]]+\]\(([^)]+)\)', readme):
-        validate(Path(src).stem, Path(src).read_text())
-    if "--links" in sys.argv:
-        for url in re.findall(r'\]\((https://[^)]+)\)', readme):
+    refs = ProfileHTML()
+    refs.feed(readme)
+    refs.close()
+    images = refs.images + re.findall(r'!\[[^]]*\]\(([^)]+)\)', readme)
+    if not images:
+        raise ValueError("No profile images")
+    for src in images:
+        path = Path(src)
+        if path.suffix != ".svg" or not path.resolve().is_relative_to(Path("assets").resolve()):
+            raise ValueError(src)
+        validate(path.stem, path.read_text())
+    print(f"Validated {len(images)} SVG references")
+    for url in refs.links + re.findall(r'(?<!!)\[[^]]+\]\(([^)]+)\)', readme):
+        if url.startswith("#") and url[1:] not in refs.anchors:
+            raise ValueError(url)
+        if "--links" in sys.argv and url.startswith("https://"):
             get(url, "text/html")
             print("OK", url)

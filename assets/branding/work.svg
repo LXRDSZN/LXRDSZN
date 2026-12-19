@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="40" viewBox="0 0 166 40" font-family="monospace">
+<rect x=".5" y=".5" width="165" height="39" rx="10" fill="#161B22" stroke="#30363D"/>
+<g transform="translate(11 8)"><path d="M3 7H21V20H3ZM8 7V4H16V7M3 12L12 14 21 12M12 12V15" fill="none" stroke="#9ECE6A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g><text x="43" y="25" font-size="15" fill="#9ECE6A" text-anchor="start">Open to work</text>
+</svg>

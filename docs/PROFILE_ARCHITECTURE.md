@@ -1,6 +1,6 @@
 # Arquitectura del perfil
 
-El README usa Markdown, un bloque details y diez imágenes relativas con textos alternativos. La cabecera y el pie de assets/branding sustituyen Capsule Render y Typing. Las listas de competencias evitan consultas a Shields. El contador Komarev se retiró para evitar rastreo y lecturas engañosas. GitHub y el correo son los canales profesionales.
+El README usa Markdown, tablas HTML de una columna e imágenes locales con textos alternativos. La cabecera y el pie de assets/branding sustituyen Capsule Render y Typing. Las tarjetas de tecnologías de assets/icons usan vectores locales de Simple Icons. El punto cian indica uso en proyectos y el violeta distingue la formación y los laboratorios. La procedencia consta en assets/icons/NOTICE.md. El contador Komarev se retiró para evitar rastreo y lecturas engañosas. GitHub y el correo son los canales profesionales.
 
 ## Datos
 
@@ -8,7 +8,7 @@ El README usa Markdown, un bloque details y diez imágenes relativas con textos 
 - overview.svg combina esas métricas con 365 fechas del calendario público de GitHub. La racha cuenta días consecutivos con actividad hasta hoy incluido, con límite de 365. Antes de la primera contribución del día puede marcar cero. activity.svg muestra las últimas 56 fechas de izquierda a derecha, escaladas al máximo del periodo. Las fechas de GitHub se conservan sin reinterpretar los eventos.
 - El calendario público consultado arrojó 57 contribuciones frente a 335 en la tarjeta externa anterior. No se pudo establecer la causa de la diferencia. Se usa una única fuente para total, racha y barras.
 - most-commit-language.svg y productive-time.svg proceden de GitHub Profile Summary Cards con tema Tokyo Night y UTC−6. Su muestra depende del proveedor. No se suman al calendario.
-- snake.svg se inicializó desde la versión oscura de output. Platane/snk renueva la animación. Se conserva output sin escribir en ella. Los diez recursos viajan con la rama, incluso antes de la primera ejecución.
+- snake.svg se inicializó desde la versión oscura de output. Platane/snk renueva la animación. Se conserva output sin escribir en ella. Los recursos viajan con la rama, incluso antes de la primera ejecución.
 
 ## Automatización
 

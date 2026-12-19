@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="88" viewBox="0 0 104 88" font-family="monospace">
+<rect x=".5" y=".5" width="103" height="87" rx="11" fill="#161B22" stroke="#30363D"/>
+<path fill="#FF935C" transform="translate(34 12) scale(1.50000)" d="M0 0v24h24V0Zm11.063 3.357h1.874v2.756L10.41 9.2h2.527v3.748h4.579l-4.578 5.592v2.104h-1.876v-2.758l2.528-3.086h-2.527V11.05h-4.58l4.58-5.592Z"/>
+<text x="52" y="72" font-size="14" fill="#DDE4F5" text-anchor="middle">Burp Suite</text>
+<circle cx="92" cy="12" r="3.5" fill="#BB9AF7"/></svg>

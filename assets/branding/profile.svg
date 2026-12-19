@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="58" viewBox="0 0 760 58" font-family="monospace">
+<rect x=".5" y=".5" width="759" height="57" rx="14" fill="#161B22" stroke="#30363D"/>
+<circle cx="24" cy="29" r="6" fill="#F7768E"/><circle cx="45" cy="29" r="6" fill="#E0AF68"/><circle cx="66" cy="29" r="6" fill="#9ECE6A"/><text x="380" y="37" font-size="24" fill="#A9B1D6" text-anchor="middle">profile.sh</text>
+<text x="710" y="37" font-size="24" fill="#00F7F4" text-anchor="start">~</text>
+</svg>

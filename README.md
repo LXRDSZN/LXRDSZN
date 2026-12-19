@@ -1,83 +1,133 @@
-![LXRDSZN — Backend, Linux and security](assets/branding/header.svg)
+<img src="assets/branding/header.svg" width="100%" alt="LXRDSZN · Backend / Linux / Security">
 
-# Hi, I'm Iván Galicia
+<h1 align="center">Hello there, I'm Iván 👋</h1>
+<p align="center">
+  <strong>Computer Systems Engineering Graduate</strong><br>
+  Backend Development · Linux Administration · Cybersecurity
+</p>
+<p align="center">
+  <img src="assets/branding/mexico.svg" alt="Mexico" height="26">
+  <img src="assets/branding/work.svg" alt="Open to work" height="26">
+  <img src="assets/branding/linux.svg" alt="Linux enthusiast" height="26">
+</p>
+<p align="center">
+  <a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#homelab">Homelab</a> · <a href="#contact">Contact</a>
+</p>
 
-I'm **César Iván Galicia Garcés**, a Computer Systems Engineering graduate focused on backend development, Linux administration and cybersecurity. I build REST APIs and web applications, then deploy and maintain the services they depend on.
+## `01 /` About me
 
-[Projects](#featured-projects) · [Skills](#technical-skills) · [Homelab](#personal-homelab) · [Contact](#contact)
+<table><tr><td>
+<img src="assets/branding/profile.svg" alt="profile.sh" width="100%">
+<p><samp>❯ whoami</samp></p>
+<p><strong>César Iván Galicia Garcés</strong> · Computer Systems Engineering graduate with hands-on experience in IT infrastructure, software development, network administration and cybersecurity.</p>
+<p><samp>❯ current_focus</samp></p>
+<p>Building reliable applications and self-hosted Linux infrastructure.</p>
+<p><samp>❯ education</samp></p>
+<p>Instituto Tecnológico de Cuautla · Studies completed, degree paperwork in progress.<br>
+Cybersecurity diploma · Digital forensics and Linux training · English B1</p>
+</td></tr></table>
 
-## About me
+## `02 /` Experience
 
-I completed my studies at **Instituto Tecnológico de Cuautla**. My degree paperwork is in progress. I also hold a diploma in cybersecurity and have completed training in digital forensics and Linux. My English level is B1.
+<table><tr><td>
+<img src="assets/branding/residency.svg" alt="Nissan Cuautla · Grupo Iragorri" width="100%">
+<p><strong>IT Department · Professional Residency</strong></p>
+<p>At Nissan Cuautla, I worked across software development, systems administration, networking and IT support.</p>
+<ul>
+<li><strong>Development</strong> · Built and deployed SITTI, a full-stack support ticket system.</li>
+<li><strong>Operations</strong> · Supported users and maintained systems, databases and network infrastructure.</li>
+<li><strong>Security</strong> · Worked on access control, backups and data migrations.</li>
+</ul>
+</td></tr></table>
 
-I'm looking for junior roles in backend or full-stack development, Linux administration, DevOps and security analysis. I’m also interested in IT support engineering.
+<a name="projects"></a>
 
-## Professional experience
+## `03 /` Featured projects
 
-**Nissan Cuautla · Grupo Iragorri** — Professional residency, IT Department
+<table><tr><td>
+<img src="assets/branding/sitti.svg" alt="SITTI · React → Express REST API → PostgreSQL" width="100%">
+<p><strong>SITTI · IT Support &amp; Ticket Management</strong></p>
+<p>I built a full-stack application for tracking support tickets. The REST API authenticates users with JWT and checks their roles before granting access.</p>
+<code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Prisma ORM</code> <code>JWT</code> <code>RBAC</code> <code>Docker</code> <code>Nginx</code> <code>Linux</code>
+</td></tr></table>
 
-I developed and deployed SITTI to help the support team track technical issues. Alongside development, I provided technical support and worked on network infrastructure, system and database administration, access control, backups and migrations.
+<table><tr><td>
+<img src="assets/branding/jobs.svg" alt="JobHunter AI · Job sources → Processing engine → PostgreSQL → Dashboard" width="100%">
+<p><strong>JobHunter AI · Automated Job Discovery</strong></p>
+<p>I collect and classify job listings from REST APIs, store them in PostgreSQL and filter them in a React dashboard. Development and production run in isolated environments.</p>
+<code>Node.js</code> <code>REST APIs</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code> <code>Linux</code> <code>systemd</code>
+</td></tr></table>
 
-## Featured projects
+<a name="homelab"></a>
 
-![SITTI — IT support tickets. React and TypeScript, REST API and PostgreSQL](assets/branding/sitti.svg)
+<table><tr><td>
+<img src="assets/branding/lab.svg" alt="Personal Homelab · Arch Linux → Docker → Self-hosted services" width="100%">
+<p><strong>Personal Homelab · Self-hosted Infrastructure</strong></p>
+<p>I administer Arch Linux over SSH, deploy containers with Docker Compose and manage services with systemd. I configure Nginx and WebDAV for local access, automate tasks with n8n and Bash, and track configuration changes in Git.</p>
+<code>Arch Linux</code> <code>Docker Compose</code> <code>PostgreSQL</code> <code>Nginx</code> <code>WebDAV</code> <code>SSH</code> <code>systemd</code> <code>n8n</code> <code>Bash</code> <code>Git</code>
+</td></tr></table>
 
-I built a React and TypeScript interface for managing tickets and following their status. The Node.js and Express REST API uses JWT for authentication and role-based access control for permissions. I used Prisma ORM with PostgreSQL and deployed the application on Linux with Docker and Nginx.
+**Desktop configurations**
 
-![JobHunter AI — job feeds processed with Node.js and stored in PostgreSQL](assets/branding/jobs.svg)
+[Arch Linux dotfiles](https://github.com/LXRDSZN/Dotfiles-Pacman-Arch-Linux) · AwesomeWM configuration, night colors and scripts.<br>
+[Parrot OS setup](https://github.com/LXRDSZN/parrot_bspwn) · Installer, Kitty, Rofi, Zsh and keyboard shortcuts.
 
-I built a pipeline that collects job listings through REST APIs, processes and classifies them with Node.js, and stores them in PostgreSQL. The React interface lets me filter openings. I keep development and production separate using Docker, Linux and systemd.
+<a name="skills"></a>
 
-### Linux desktop configurations
+## `04 /` Tech stack
 
-- [Arch Linux dotfiles](https://github.com/LXRDSZN/Dotfiles-Pacman-Arch-Linux) — My AwesomeWM configuration, with a night color scheme and supporting scripts.
-- [Parrot desktop setup](https://github.com/LXRDSZN/parrot_bspwn) — An installation script and desktop configuration files for Kitty, Rofi and Zsh, with notes on keyboard shortcuts.
+<img src="assets/branding/key.svg" width="340" alt="Cyan dot for projects and homelab, violet dot for training and labs">
 
-## Technical skills
+#### Programming languages
 
-**Tools I use in projects and my homelab**
+<img src="assets/icons/javascript.svg" alt="JavaScript (project)" width="96"> <img src="assets/icons/typescript.svg" alt="TypeScript (project)" width="96"> <img src="assets/icons/gnubash.svg" alt="Bash (project)" width="96"> <img src="assets/icons/python.svg" alt="Python (lab)" width="96"> <img src="assets/icons/openjdk.svg" alt="Java (lab)" width="96"> <img src="assets/icons/php.svg" alt="PHP (lab)" width="96">
 
-- **Languages** · `JavaScript`, `TypeScript`, `Bash` and `SQL`
-- **Backend** · `Node.js`, `Express`, `REST APIs`, `Prisma ORM`, `JWT` and `RBAC`
-- **Frontend and data** · `React` and `PostgreSQL`
-- **Infrastructure** · `Arch Linux`, `Parrot OS`, `Docker Compose`, `Nginx`, `SSH`, `systemd`, `Git` and `GitHub`
-- **Automation** · `n8n` workflows and `Bash` scripts
+#### Backend & databases
 
-**Additional training and lab work**
+<img src="assets/icons/nodedotjs.svg" alt="Node.js (project)" width="96"> <img src="assets/icons/express.svg" alt="Express (project)" width="96"> <img src="assets/icons/postgresql.svg" alt="PostgreSQL (project)" width="96"> <img src="assets/icons/prisma.svg" alt="Prisma (project)" width="96"> <img src="assets/icons/jsonwebtokens.svg" alt="JWT (project)" width="96"> <img src="assets/icons/mariadb.svg" alt="MariaDB (lab)" width="96"> <img src="assets/icons/mongodb.svg" alt="MongoDB (lab)" width="96"> <img src="assets/icons/firebase.svg" alt="Firebase (lab)" width="96">
 
-- **Programming and web** · Python automation, Java, PHP, Vue.js, HTML5, CSS3 and Vite
-- **Data and integration** · MariaDB, MongoDB, Firebase and Model Context Protocol (MCP)
-- **Security and digital forensics** · Nmap, Wireshark, Burp Suite, Metasploit, Nessus, Autopsy, Maltego and OWASP guidance
+#### Frontend development
 
-## Personal homelab
+<img src="assets/icons/react.svg" alt="React (project)" width="96"> <img src="assets/icons/vuedotjs.svg" alt="Vue.js (lab)" width="96"> <img src="assets/icons/html5.svg" alt="HTML5 (lab)" width="96"> <img src="assets/icons/css.svg" alt="CSS3 (lab)" width="96"> <img src="assets/icons/vite.svg" alt="Vite (lab)" width="96">
 
-![Arch Linux homelab running containerized services](assets/branding/lab.svg)
+#### Linux & infrastructure
 
-I run self-hosted services on Arch Linux. I use SSH to manage the hosts, Docker Compose to define services and systemd to manage their lifecycle. I configure Nginx and WebDAV for access over my local network, maintain PostgreSQL databases and automate recurring tasks with n8n and Bash. I track configuration changes in Git.
+<img src="assets/icons/archlinux.svg" alt="Arch Linux (project)" width="96"> <img src="assets/icons/parrotsecurity.svg" alt="Parrot OS (project)" width="96"> <img src="assets/icons/linux.svg" alt="Linux (project)" width="96"> <img src="assets/icons/docker.svg" alt="Docker (project)" width="96"> <img src="assets/icons/nginx.svg" alt="Nginx (project)" width="96"> <img src="assets/icons/git.svg" alt="Git (project)" width="96"> <img src="assets/icons/github.svg" alt="GitHub (project)" width="96">
 
-## GitHub statistics
+#### Cybersecurity & digital forensics
 
-![Public repositories, stars, contribution streak and top languages by repository](assets/stats/overview.svg)
+<img src="assets/icons/wireshark.svg" alt="Wireshark (lab)" width="96"> <img src="assets/icons/burpsuite.svg" alt="Burp Suite (lab)" width="96"> <img src="assets/icons/metasploit.svg" alt="Metasploit (lab)" width="96"> <img src="assets/icons/owasp.svg" alt="OWASP (lab)" width="96">
 
-The yearly total covers 365 days of contributions. Language counts show how many repositories use each as their primary language.
+Forensics and security labs also include `Autopsy`, `Nmap`, `Nessus` and `Maltego`.
 
-<details>
-<summary>Commit languages and activity by hour in Mexico City</summary>
+#### Automation & integration
 
-![Languages by commit](assets/stats/most-commit-language.svg)
+<img src="assets/icons/n8n.svg" alt="n8n (project)" width="96"> <img src="assets/icons/modelcontextprotocol.svg" alt="MCP (lab)" width="96">
 
-![Commit times in UTC−6](assets/stats/productive-time.svg)
+I use REST APIs and Bash scripts in projects, and practice Python automation in the lab.
 
-</details>
+## `05 /` GitHub activity
 
-## Contribution activity
+<p align="center">
+  <img src="assets/stats/overview.svg" width="100%" alt="Public repositories, stars, 365-day contribution total, streak and top languages by repository">
+</p>
 
-![Daily contributions over the last eight weeks](assets/stats/activity.svg)
+The streak counts consecutive days through today. Language bars count repositories by primary language and don’t measure proficiency.
 
-![Animated snake crossing my GitHub contribution calendar](assets/stats/snake.svg)
+<p align="center">
+  <img src="assets/stats/most-commit-language.svg" width="400" alt="Top languages by commit">
+  <img src="assets/stats/productive-time.svg" width="400" alt="Commit activity by hour in Mexico City, UTC−6">
+</p>
+<p align="center">
+  <img src="assets/stats/activity.svg" width="100%" alt="Daily contributions over the last eight weeks">
+  <img src="assets/stats/snake.svg" width="100%" alt="Animated GitHub contribution calendar">
+</p>
 
-## Contact
-
-[ivangaliciagarces@gmail.com](mailto:ivangaliciagarces@gmail.com) · [GitHub @LXRDSZN](https://github.com/LXRDSZN)
-
-![LXRDSZN terminal prompt](assets/branding/footer.svg)
+<a name="contact"></a>
+<h2 align="center">Let's connect</h2>
+<p align="center">Open to junior roles in backend and full-stack development, Linux administration, DevOps, cybersecurity and IT support.</p>
+<p align="center">
+  <a href="mailto:ivangaliciagarces@gmail.com"><img src="assets/branding/email.svg" alt="Email Iván" height="42"></a>
+  <a href="https://github.com/LXRDSZN"><img src="assets/branding/github.svg" alt="GitHub @LXRDSZN" height="42"></a>
+</p>
+<p align="center"><img src="assets/branding/footer.svg" width="100%" alt="❯ lxrdszn@archlinux:~$ █"></p>
