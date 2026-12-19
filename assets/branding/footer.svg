@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="70" viewBox="0 0 760 70" font-family="monospace">
-<rect x=".5" y=".5" width="759" height="69" rx="14" fill="#0D1117" stroke="#30363D"/>
-<path d="M24 35H160M600 35H736" fill="none" stroke="#30363D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="380" y="44" font-size="25" fill="#00F7F4" text-anchor="middle">❯ lxrdszn@archlinux:~$ █</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90"><defs><linearGradient id="bg"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#1A243D"/></linearGradient><linearGradient id="bird"><stop stop-color="#00F7F4"/><stop offset="1" stop-color="#7AA2F7"/></linearGradient></defs><rect x="1" y="1" width="998" height="88" rx="18" fill="url(#bg)" stroke="#30363D"/><text x="500" y="55" font-family="monospace" font-size="28" font-weight="400" fill="#7AA2F7" text-anchor="middle">❯ lxrdszn@archlinux:~$ █</text></svg>
