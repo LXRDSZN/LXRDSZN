@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 48" width="800" height="48">
+ <rect width="800" height="48" rx="9" fill="#0D1117"/>
+ <path stroke="#30363D" d="M24 24H280M520 24H776"/>
+ <text x="400" y="32" text-anchor="middle" font-family="monospace" font-size="22" fill="#7AA2F7">~/lxrdszn <tspan fill="#00F7F4">$ _</tspan></text>
+</svg>

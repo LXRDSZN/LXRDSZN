@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 168" width="800" height="168">
+ <rect x="1" y="1" width="798" height="166" rx="14" fill="#0D1117" stroke="#30363D"/>
+ <path stroke="#30363D" d="M1 36H799"/>
+ <circle cx="24" cy="19" r="5" fill="#00F7F4"/><circle cx="42" cy="19" r="5" fill="#7AA2F7"/><circle cx="60" cy="19" r="5" fill="#30363D"/>
+ <g font-family="monospace">
+ <text x="400" y="25" text-anchor="middle" font-size="17" fill="#C9D1D9">ivan@archlinux ~</text>
+ <text x="28" y="105" font-size="62" font-weight="bold" fill="#00F7F4">&gt; LXRDSZN<tspan fill="#7AA2F7">_</tspan></text>
+ <text x="32" y="142" font-size="23" fill="#C9D1D9">Backend / Linux / Security</text></g>
+ <g fill="none" stroke-width="3" stroke-linejoin="round"><path stroke="#7AA2F7" d="M510 138l70-70 32 32 45-45 83 83H510Z"/><path stroke="#00F7F4" d="M548 138l32-32 32 32 45-45 45 45M574 138l83-83M612 100l38 38"/></g>
+</svg>
