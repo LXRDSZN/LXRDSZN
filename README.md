@@ -10,20 +10,7 @@
 
 ## 01 / About me
 
-```text
-profile.sh
-❯ whoami
-```
-
-Computer Systems Engineering graduate with hands-on experience in IT infrastructure, software development, network administration and cybersecurity.
-
-```text
-❯ current_focus
-```
-
-Building reliable applications and self-hosted Linux infrastructure.
-
-**Instituto Tecnológico de Cuautla** · Studies completed; degree paperwork in progress. Cybersecurity diploma · Digital forensics and Linux training · English B1.
+![Terminal profile: education, experience and current focus](assets/branding/profile.svg)
 
 ## 02 / Experience
 
@@ -35,21 +22,15 @@ Developed and deployed SITTI during my professional residency. Worked on softwar
 
 ## 03 / Featured projects
 
-### SITTI
-
 ![SITTI architecture: React UI, Express API and PostgreSQL](assets/branding/sitti.svg)
 
 Full-stack IT support ticket management application with JWT authentication, role-based access control and ticket tracking. Deployed with Docker and Nginx.
-
-### JobHunter AI
 
 ![JobHunter AI: job sources, processing engine, database and dashboard](assets/branding/jobs.svg)
 
 Job collection, classification and persistence with isolated development and production environments.
 
 <a name="homelab"></a>
-
-### Personal Homelab
 
 ![Personal Homelab: Arch Linux, Docker Compose and self-hosted services](assets/branding/lab.svg)
 
@@ -61,17 +42,17 @@ Linux service administration, containerized deployments, SSH, Nginx, PostgreSQL,
 
 ## 04 / Tech stack
 
-![Languages: Python, TypeScript, JavaScript, Bash, SQL](assets/branding/stack-0.svg)
+![Programming Languages: Python, TypeScript, JavaScript, Bash](assets/branding/stack-0.svg)
 
-![Backend & data: Node.js, Express, PostgreSQL, Prisma, REST APIs](assets/branding/stack-1.svg)
+![Backend & Databases: Node.js, Express, PostgreSQL, Prisma](assets/branding/stack-1.svg)
 
-![Frontend: React, Vue.js, HTML5, CSS3, Vite](assets/branding/stack-2.svg)
+![Frontend: React, HTML5, CSS3](assets/branding/stack-2.svg)
 
-![Infrastructure: Arch Linux, Parrot OS, Docker, Nginx, Git](assets/branding/stack-3.svg)
+![Infrastructure: Arch Linux, Docker, Nginx, Git](assets/branding/stack-3.svg)
 
-![Security & forensics: Nmap, Wireshark, Burp Suite, Metasploit, Autopsy](assets/branding/stack-4.svg)
+![Security & forensics: Parrot OS, Nmap, Wireshark, Burp Suite](assets/branding/stack-4.svg)
 
-![Automation: n8n, SSH, systemd, MCP, Compose](assets/branding/stack-5.svg)
+![Automation: n8n, REST APIs, systemd, SSH](assets/branding/stack-5.svg)
 
 **Hands-on project tools:** JavaScript, TypeScript, Bash, SQL, Node.js, Express, React, Prisma, PostgreSQL, JWT, RBAC, Docker, Nginx, Linux, SSH, systemd, Git and n8n.
 
