@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="398" viewBox="0 0 600 398">
 <rect width="100%" height="100%" rx="12" fill="#1A1B26" stroke="#30363D" stroke-width="2"/>
-<text x="20" y="35" fill="#7AA2F7" font-family="monospace" font-size="22">GitHub  /  2026-12-20</text>
+<text x="20" y="35" fill="#7AA2F7" font-family="monospace" font-size="22">GitHub  /  2026-12-22</text>
 <text x="20" y="191" fill="#7AA2F7" font-family="monospace" font-size="22">Top languages by repository</text>
 <text x="20" y="232" fill="#C9D1D9" font-family="monospace" font-size="22">Vue</text>
-<text x="20" y="267" fill="#C9D1D9" font-family="monospace" font-size="22">Java</text>
-<text x="20" y="302" fill="#C9D1D9" font-family="monospace" font-size="22">JavaScript</text>
+<text x="20" y="267" fill="#C9D1D9" font-family="monospace" font-size="22">JavaScript</text>
+<text x="20" y="302" fill="#C9D1D9" font-family="monospace" font-size="22">Java</text>
 <text x="20" y="337" fill="#C9D1D9" font-family="monospace" font-size="22">TypeScript</text>
 <text x="20" y="372" fill="#C9D1D9" font-family="monospace" font-size="22">Lua</text>
-<path d="M20 154H580" stroke="#30363D"/><g text-anchor="middle" font-family="monospace"><text x="75" y="96" font-size="39" fill="#00F7F4">19</text><text x="75" y="129" font-size="19" fill="#C9D1D9">Repos</text></g>
-<g text-anchor="middle" font-family="monospace"><text x="221" y="96" font-size="39" fill="#00F7F4">3</text><text x="221" y="129" font-size="19" fill="#C9D1D9">Stars</text></g>
-<g text-anchor="middle" font-family="monospace"><text x="367" y="96" font-size="39" fill="#00F7F4">64</text><text x="367" y="129" font-size="19" fill="#C9D1D9">Year total</text></g>
+<path d="M20 154H580" stroke="#30363D"/><g text-anchor="middle" font-family="monospace"><text x="75" y="96" font-size="39" fill="#00F7F4">14</text><text x="75" y="129" font-size="19" fill="#C9D1D9">Repos</text></g>
+<g text-anchor="middle" font-family="monospace"><text x="221" y="96" font-size="39" fill="#00F7F4">2</text><text x="221" y="129" font-size="19" fill="#C9D1D9">Stars</text></g>
+<g text-anchor="middle" font-family="monospace"><text x="367" y="96" font-size="39" fill="#00F7F4">55</text><text x="367" y="129" font-size="19" fill="#C9D1D9">Year total</text></g>
 <g text-anchor="middle" font-family="monospace"><text x="513" y="96" font-size="39" fill="#00F7F4">0</text><text x="513" y="129" font-size="19" fill="#C9D1D9">Day streak</text></g>
-<rect x="215" y="218" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="218" width="315" height="12" rx="6" fill="#00F7F4"/><text x="579" y="232" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">7</text>
-<rect x="215" y="253" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="253" width="225" height="12" rx="6" fill="#7AA2F7"/><text x="579" y="267" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">5</text>
-<rect x="215" y="288" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="288" width="90" height="12" rx="6" fill="#BB9AF7"/><text x="579" y="302" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">2</text>
-<rect x="215" y="323" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="323" width="90" height="12" rx="6" fill="#A9B1D6"/><text x="579" y="337" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">2</text>
-<rect x="215" y="358" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="358" width="45" height="12" rx="6" fill="#9ECE6A"/><text x="579" y="372" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">1</text>
+<rect x="215" y="218" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="218" width="315" height="12" rx="6" fill="#00F7F4"/><text x="579" y="232" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">5</text>
+<rect x="215" y="253" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="253" width="126" height="12" rx="6" fill="#7AA2F7"/><text x="579" y="267" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">2</text>
+<rect x="215" y="288" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="288" width="126" height="12" rx="6" fill="#BB9AF7"/><text x="579" y="302" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">2</text>
+<rect x="215" y="323" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="323" width="126" height="12" rx="6" fill="#A9B1D6"/><text x="579" y="337" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">2</text>
+<rect x="215" y="358" width="315" height="12" rx="6" fill="#212B3D"/><rect x="215" y="358" width="63" height="12" rx="6" fill="#9ECE6A"/><text x="579" y="372" text-anchor="end" fill="#C9D1D9" font-size="22" font-family="monospace">1</text>
 </svg>
